@@ -71,7 +71,7 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> {
         backgroundColor: const Color(0xFF4A90E2),
         onPressed: () => _showAddTransactionForm(context),
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(15)),
-        child: const Icon(Icons.remove, color: Colors.white),
+        child: const Icon(Icons.add, color: Colors.white),
       ),
     );
   }
@@ -116,7 +116,7 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> {
               onPressed: () => _showSnackBar("Total saldo dari Pemasukan - Pengeluaran"),
             ),
           ]),
-          Text("Rp ${NumberFormat("#,###").format(12500000 + income - expense)}", style: const TextStyle(color: Colors.white, fontSize: 26, fontWeight: FontWeight.bold)),
+          Text("Rp ${NumberFormat("#,###").format(income - expense)}", style: const TextStyle(color: Colors.white, fontSize: 26, fontWeight: FontWeight.bold)),
           const SizedBox(height: 20),
           Row(mainAxisAlignment: MainAxisAlignment.spaceBetween, children: [
             _cardInfo(Icons.arrow_upward, "Pemasukan", "Rp ${NumberFormat("#,###").format(income)}"),
